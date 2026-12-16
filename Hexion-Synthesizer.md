@@ -69,9 +69,12 @@ Reverb controls include color, low/high cut, pre-delay, size, diffusion, decay, 
 
 - Draft quality controls playback.
 - Render quality controls WAV export.
-- Default Draft quality is 4x; default Render quality is 8x.
-- HQ envelopes evaluate articulators at oversampled rate.
-- Hexion output is decimated before host-rate effects.
+- Draft defaults to 2x oversampling with HQ Draft envelopes off.
+- Render defaults to 8x oversampling with HQ Render envelopes on.
+- Hexion uses event-chunked, voice-outer block synthesis.
+- Releasing silent voices are culled automatically, and stolen voices use short de-click decay.
+- Filter waveshapers can use a pre-baked 512-step lookup table.
+- Hexion output uses contiguous half-band decimation before block-based host-rate effects.
 - Lower Draft quality or disable HQ Draft envelopes if CPU approaches 100%.
 
 Projects store Hexion patches in schema v8, including controls, harmonics, curves, matrix, and quality settings. Export instantiates separate Hexion runtimes and ends at the final Playlist clip. Leave trailing arrangement time for release and effects tails.

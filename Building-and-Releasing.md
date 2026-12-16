@@ -84,7 +84,7 @@ Repository variables or secrets:
 
 1. Update `CMakeLists.txt` project version.
 2. Update `CHANGELOG.md`.
-3. Commit and push a `vX.Y.Z` tag.
+3. Commit and push a `vX.Y.Z` tag, for example `v0.8.0`.
 4. Approve signing requests if manual approval is enabled.
 5. Verify all three executable signatures.
 6. Publish the installer and `.sha256` file.

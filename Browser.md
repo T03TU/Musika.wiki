@@ -30,8 +30,10 @@ The `Current project` section updates after project edits, undo/redo, and plugin
 - **Generators**: open samplers, instruments, automation channels, or automatable parameter trees.
 - **Remote control**: inspect project automation links and global MIDI routes.
 - **Samples**: find files used by samplers or streamed audio clips.
+- **Backups**: open timestamped autosave and overwrite snapshots for the active project.
 
 `Recent files` retains up to 24 recent samples, plugins, and projects.
+Musika also supports up to 30 custom search folders across Samples, Presets, and Projects, with custom Browser aliases. Configure them in the Browser or **Settings -> File**. Browser and Playlist audio menus can open files through configured external tools.
 
 ## Preset sidecars
 
@@ -65,5 +67,5 @@ Audio selections show title, date, size, path, rate, bit depth, duration, and a 
 ## Persistence
 
 - Managed directories: `%APPDATA%\Musika\config.json`
-- Browser state, stars, and recent files: `%APPDATA%\Musika\browser_state.json`
+- Browser state, stars, and recent files: `%APPDATA%\Musika\browser_state.json`; clear the browser cache and thumbnails under **Settings -> File -> Troubleshooting**
 - Library width and collapse state: `%APPDATA%\Musika\workspace.xml`

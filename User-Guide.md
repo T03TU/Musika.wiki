@@ -4,6 +4,15 @@ This guide covers a typical first project in Musika. For implementation-level be
 
 [Home](Home) | [Browser](Browser) | [Channel Rack](Channel-Rack) | [Channel Sampler](Channel-Sampler) | [Automation Clips](Automation-Clips) | [Hexion Synthesizer](Hexion-Synthesizer) | [Metronome and Tempo Tapper](Metronome-and-Tempo-Tapper) | [Audio Interface and Recording](Audio-Interface-and-Recording)
 
+Musika uses a custom title bar and a modular ribbon. For ribbon, monitor, and theme controls, see [Workspace UI](Workspace-UI).
+
+## Customize the workspace
+
+- Open **Settings -> Workspace** or the title-bar ribbon button to choose a ribbon display mode and icon density.
+- Drag ribbon section cards to reorder or move them. Right-click a section to rename, hide, move, show headers, or reset the layout.
+- Choose from nine themes and override accent, background, panel, and audio colours.
+- Use the Global Audio Monitor in Combined, Oscilloscope, or Stereo Meter mode.
+
 ## Set up sound
 
 1. Install Musika and open it from the Start menu.
@@ -25,10 +34,15 @@ Add a channel and use the 16th-note step grid in the Channel Rack. Select a row 
 
 ### Piano Roll basics
 
-- `Ctrl+E` while paused enters the note tool.
+- `Ctrl+E` or **Insert -> Arm Step Entry** enters the step-entry tool.
 - `Numpad *` adds a rest or extends a held note.
 - `Numpad /` moves backward.
 - Use one-step entry or overdub MIDI recording from the active pattern.
+- Use **View -> Ghost Channels**, **Scale Lock**, and the **Control Lane** selector for advanced editing.
+- Use **Note -> Slide/Portamento**, Color Groups, and **Note Properties** for per-note articulation.
+- Use **Score -> Algorithmic Tools** to preview and apply Quick Quantize, Arpeggiator, Strumizer, Chopper, Randomizer, Flip, Legato, or Limit to Scale.
+
+See [Piano Roll](Piano-Roll).
 
 ### Play from MIDI or the typing piano
 
@@ -100,6 +114,8 @@ See [Metronome and Tempo Tapper](Metronome-and-Tempo-Tapper).
 
 - Save projects in `.musika` format.
 - Project data retains media references, MIDI assignments, input bindings, sampler settings, automation, channel customization, and bus names.
+- **Settings -> File** provides timed or event-aware autosave, ring-buffer backup retention, backup recovery, a user-data folder, up to 30 Browser search folders, external tools, and cache/settings reset controls.
+- Use **File -> Revert to last backup** or **Browser -> Current project -> Backups** to reopen an earlier snapshot.
 - Musika opens older project formats and moves legacy settings to supported defaults.
 - Use Undo and Redo for project edits.
 - Export a song to stereo 24-bit WAV. Musika applies automation and sampler settings sample-accurately.
@@ -115,5 +131,7 @@ See [Metronome and Tempo Tapper](Metronome-and-Tempo-Tapper).
 | Plugin editor missing | VST3 plugin scan and instrument/effect slot selection |
 | High Hexion CPU | Lower Draft quality, disable HQ Draft envelopes, or reduce unison |
 | Export differs from playback | Confirm Hexion Render quality and leave time for release/effect tails |
+| Earlier project state is needed | Use **File -> Revert to last backup** or open a snapshot under **Browser -> Current project -> Backups** |
+| Missing samples or stale thumbnails | Check extra search folders and use **Settings -> File -> Troubleshooting -> Reset browser cache** |
 
 Run the Windows release [Smoke Test Checklist](Smoke-Test-Checklist) after packaging changes.
